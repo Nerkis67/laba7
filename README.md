@@ -15,7 +15,7 @@
 
 ### Установка git
 
-![Иконка Git](https://git-scm.com)15:40
+![Иконка Git]([https://git-scm.com](https://www.bing.com/images/search?q=%d0%b8%d0%ba%d0%be%d0%bd%d0%ba%d0%b0git&id=DB5715B062E539115E3DF9EDE6690F23D68DDD8D&FORM=IQFRBA))
 
 Консольная версия git может быть взята с сайта https://git-scm.com/downloads
    
@@ -25,10 +25,11 @@
 
 ## Базовые команды
 
-''' git status
+``` 
+git status
 git add .
 git commit -m "Update project files"
 git log --oneline
-'''
+```
 
 
