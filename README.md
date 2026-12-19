@@ -15,25 +15,20 @@
 
 ### Установка git
 
+![Иконка Git](https://git-scm.com)15:40
+
 Консольная версия git может быть взята с сайта https://git-scm.com/downloads
    
 ## Пример использования
 
 Ниже приведён фрагмент кода основной функции вычисления:
 
+## Базовые команды
 
-Python
-def calculate(a, b, operation):
-    if operation == "+":
-        return a + b
-    elif operation == "-":
-        return a - b
-    return "Неизвестная операция"
+''' git status
+git add .
+git commit -m "Update project files"
+git log --oneline
+'''
 
-print(calculate(10, 5, "+"))  # Вывод: 15
-### Иллюстрация работы
 
-![Иконка Git](https://git-scm.com)
-Python.org
-Welcome to Python.org
-The official home of the Python Programming Language
